@@ -1,7 +1,7 @@
-# 🌍 Cumilla District Boundary using OSM + Google Earth Engine
+# 🌍 District Boundary Selection using OSM + Google Earth Engine 
 
 ## 📌 Project Overview
-This project extracts the **Cumilla District boundary** from OpenStreetMap (OSM), converts it into a format compatible with Google Earth Engine (GEE), and visualizes it on an interactive map.
+This code extracts the **Cumilla District boundary** from OpenStreetMap (OSM), converts it into a format compatible with Google Earth Engine (GEE), and visualizes it on an interactive map.
 
 It removes the need for manual shapefiles and allows direct access to administrative boundaries using online geospatial data.
 
@@ -85,19 +85,6 @@ Save map image for documentation:
 Map.to_image('screenshots/map_preview.png')
 ```
 
----
-
-## 📁 Project Structure
-```
-project-folder/
-│── main.py
-│── README.md
-│── requirements.txt
-│── screenshots/
-│     └── map_preview.png
-```
-
----
 
 ## 📌 Output
 - Interactive map of Cumilla District
@@ -122,4 +109,4 @@ project-folder/
 ---
 
 ## 👤 Author
-GIS
+Arman
